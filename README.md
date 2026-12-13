@@ -1,11 +1,16 @@
 <div align="center">
 
+<img src="./logo.png" alt="Drum Kit Logo" width="88" />
+
 # 🥁 Drum Kit
 
 **Interactive Browser-Based Virtual Drum Kit with Dual Mouse/Keyboard Triggers, Custom Instrument Artwork, and Real-Time Press Animations**
 
 Built with vanilla **HTML5**, **CSS3**, and **JavaScript** — click any of the seven on-screen drum pads or press **`w`**, **`a`**, **`s`**, **`d`**, **`j`**, **`k`**, **`l`** on your keyboard to play dedicated MP3 percussion samples with synchronized `100 ms` visual feedback.
 
+### [Live Demo — Play Drum Kit](https://sagarsen2003.github.io/Drum-kit/)
+
+[![Live Site](https://img.shields.io/badge/LIVE_DEMO-Drum_Kit-DA0463?style=for-the-badge&logo=githubpages&logoColor=white)](https://sagarsen2003.github.io/Drum-kit/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -18,8 +23,9 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ## Demo
 
-### Interactive Drum Kit Walkthrough
+### Live Working Site & Walkthrough
 
+> **Live Website:** https://sagarsen2003.github.io/Drum-kit/  
 > Live browser capture showing clicking **`w`** (Tom 1), sweeping across all seven drum pads via keyboard (**`a`** → **`s`** → **`d`** → **`j`** → **`k`** → **`l`**), playing a Kick-Snare groove (**`l`** → **`j`** → **`l`**), and landing a simultaneous **`k` + `l`** Crash & Kick Bass combo with `.pressed` highlight animations.
 
 <div align="center">
@@ -117,6 +123,9 @@ flowchart TD
 
 ```text
 Drum-kit/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml                      # GitHub Pages static deployment workflow
 ├── docs/
 │   ├── demo/
 │   │   └── drum-kit-demo.gif               # Animated mouse & keyboard gameplay walkthrough
@@ -125,7 +134,11 @@ Drum-kit/
 │       ├── 02-click-tom-pressed.png        # Mouse click feedback on Tom 1 ('w')
 │       ├── 03-keyboard-snare-pressed.png   # Keyboard keypress feedback on Snare ('j')
 │       └── 04-combo-crash-kick.png         # Simultaneous Crash ('k') + Kick ('l') hit
-├── index.html                              # Page markup, 7 drum buttons, Google Font & script tag
+├── favicon.svg                             # Scalable vector browser tab icon logo
+├── favicon.ico                             # Multi-size ICO favicon (16x16, 32x32, 48x48)
+├── favicon-32x32.png                       # 32x32 PNG browser tab icon
+├── logo.png                                # 256x256 Drum Kit app icon & README logo
+├── index.html                              # Page markup, favicon links, 7 drum buttons & script tag
 ├── styles.css                              # Navy theme, Arvo font, pad images & .pressed style
 ├── index.js                                # Click/keypress listeners, makeSound() & buttonAnimation()
 ├── tom1.png                                # Pad image for 'w' (Tom 1)
@@ -148,6 +161,8 @@ Drum-kit/
 ---
 
 ## Getting Started
+
+Play immediately online at **[https://sagarsen2003.github.io/Drum-kit/](https://sagarsen2003.github.io/Drum-kit/)**, or run locally:
 
 ### Prerequisites
 
